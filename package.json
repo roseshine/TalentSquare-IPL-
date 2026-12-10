@@ -1,0 +1,42 @@
+{
+  "name": "talentsphere-platform",
+  "version": "1.0.0",
+  "description": "Competition, Talent, Job Fair, and Ranking Platform",
+  "main": "server.js",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "prestart": "node scripts/build.js",
+    "start": "node server.js",
+    "predev": "node scripts/build.js",
+    "dev": "node server.js",
+    "test": "node --test node-backend/*.test.js",
+    "admin:promote": "node node-backend/promote.js",
+    "prestart:local": "node scripts/build.js",
+    "start:local": "node scripts/local-mongo.js",
+    "test:local": "node scripts/local-mongo.js --test"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "mongodb": "6.21.0",
+    "nodemailer": "10.6.1",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "sharp": "0.34.5"
+  },
+  "devDependencies": {
+    "esbuild": "0.27.0",
+    "tailwindcss": "3.4.17"
+  },
+  "keywords": [
+    "competition",
+    "hackathon",
+    "job-fair",
+    "ranking",
+    "talent",
+    "recruitment"
+  ],
+  "author": "TalentSphere Team",
+  "license": "MIT"
+}
